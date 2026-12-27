@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 80" width="220" height="80">
+  <rect x="8" y="12" width="204" height="56" rx="28" fill="#F9E4E7" stroke="#A63A50" stroke-width="2" />
+  <path d="M36 44c0-3.2 2.5-5.7 5.7-5.7 1.8 0 3.5.9 4.5 2.3 1-1.4 2.7-2.3 4.5-2.3 3.2 0 5.7 2.5 5.7 5.7 0 5.4-10.2 11.4-10.2 11.4S36 49.4 36 44z" fill="#A63A50" transform="translate(0,-6) scale(0.85)" />
+  <text x="124" y="39" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="20" fill="#A63A50">Sweet Repeats</text>
+  <text x="124" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="600" font-size="9" letter-spacing="2.2" fill="#5C4B4E">PRELOVED FASHION</text>
+</svg>
