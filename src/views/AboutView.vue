@@ -1,50 +1,50 @@
 <template>
-  <div class="px-5 md:px-10 py-6 space-y-12 text-left">
+  <div class="px-3 sm:px-5 md:px-10 py-4 sm:py-6 space-y-7 sm:space-y-12 text-left">
     <!-- About Me Editorial Card -->
-    <article class="editorial-card rounded-3xl px-6 py-8 md:px-12 md:py-11 relative overflow-hidden">
+    <article class="editorial-card rounded-2xl sm:rounded-3xl px-4 py-5 sm:px-6 sm:py-8 md:px-12 md:py-11 relative overflow-hidden">
       <div class="absolute -top-10 -right-10 w-36 h-36 rounded-full bg-blush/35 blur-2xl pointer-events-none" aria-hidden="true"></div>
 
-      <header class="mb-7 fadein-bot">
-        <span class="pill-badge mb-3">
+      <header class="mb-4 sm:mb-7 fadein-bot">
+        <span class="pill-badge mb-2 sm:mb-3">
           <i class="fas fa-feather-pointed text-[10px]"></i>
           <span>Get To Know Me</span>
         </span>
-        <h2 class="font-serif text-3xl md:text-4xl font-bold text-maroon flex items-center gap-4">
+        <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-maroon flex items-center gap-3 sm:gap-4">
           <span>About Me</span>
           <span class="h-[2px] flex-1 max-w-[14rem] bg-gradient-to-r from-blush to-transparent rounded-full"></span>
         </h2>
       </header>
 
-      <section class="flex flex-col items-center gap-8 lg:flex-row lg:gap-12">
+      <section class="flex flex-col items-center gap-5 sm:gap-8 lg:flex-row lg:gap-12">
         <!-- Cute Arch Portrait -->
         <div class="relative flex-shrink-0 pop-in stagger-1">
-          <div class="w-52 h-64 sm:w-60 sm:h-72 rounded-t-full rounded-b-3xl bg-gradient-to-b from-blush via-blush-soft to-cream border-2 border-maroon/20 shadow-soft overflow-hidden p-1.5">
+          <div class="w-36 h-44 sm:w-60 sm:h-72 rounded-t-full rounded-b-2xl sm:rounded-b-3xl bg-gradient-to-b from-blush via-blush-soft to-cream border-2 border-maroon/20 shadow-soft overflow-hidden p-1 sm:p-1.5">
             <img
               src="/img/about-portrait.jpg"
               alt="Anaya Bunga Kirana"
               loading="lazy"
               decoding="async"
-              class="w-full h-full object-cover object-top rounded-t-full rounded-b-2xl hover:scale-105 transition-transform duration-500"
+              class="w-full h-full object-cover object-top rounded-t-full rounded-b-xl sm:rounded-b-2xl hover:scale-105 transition-transform duration-500"
             >
           </div>
-          <span class="absolute -bottom-2 -right-2 w-10 h-10 rounded-full bg-maroon text-cream flex items-center justify-center shadow-soft animate-float-reverse">
-            <i class="fas fa-heart text-xs"></i>
+          <span class="absolute -bottom-1.5 -right-1.5 sm:-bottom-2 sm:-right-2 w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-maroon text-cream flex items-center justify-center shadow-soft animate-float-reverse">
+            <i class="fas fa-heart text-[10px] sm:text-xs"></i>
           </span>
         </div>
 
         <!-- 3 Narrative Timeline Nodes -->
-        <div class="flex-1 relative border-l-2 border-blush pl-6 md:pl-8 space-y-6">
+        <div class="flex-1 relative border-l-2 border-blush pl-5 sm:pl-6 md:pl-8 space-y-4 sm:space-y-6">
           <div
             v-for="(node, idx) in aboutNodes"
             :key="node.title"
             class="relative slide-in-right"
             :class="`stagger-${idx + 1}`"
           >
-            <span class="absolute -left-[33px] md:-left-[41px] top-1 w-4 h-4 rounded-full bg-surface border-[3px] border-maroon shadow-sm"></span>
-            <h3 class="text-xs sm:text-sm font-bold tracking-[0.12em] uppercase text-maroon mb-1.5">
+            <span class="absolute -left-[29px] sm:-left-[33px] md:-left-[41px] top-1 w-4 h-4 rounded-full bg-surface border-[3px] border-maroon shadow-sm"></span>
+            <h3 class="text-[11px] sm:text-sm font-bold tracking-[0.12em] uppercase text-maroon mb-1 sm:mb-1.5">
               {{ node.title }}
             </h3>
-            <p class="text-sm md:text-[15px] text-charcoal leading-relaxed">
+            <p class="text-xs sm:text-sm md:text-[15px] text-charcoal leading-relaxed">
               {{ node.text }}
             </p>
           </div>
@@ -53,39 +53,39 @@
     </article>
 
     <!-- Personal Profile Card -->
-    <article v-reveal="'up'" class="rounded-3xl bg-blush/55 border border-maroon/15 px-6 py-8 md:px-10 md:py-10 shadow-soft">
-      <header class="text-center mb-7">
-        <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-maroon/90 mb-2">
+    <article v-reveal="'up'" class="rounded-2xl sm:rounded-3xl bg-blush/55 border border-maroon/15 px-3.5 py-5 sm:px-6 sm:py-8 md:px-10 md:py-10 shadow-soft">
+      <header class="text-center mb-4 sm:mb-7">
+        <span class="inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.16em] text-maroon/90 mb-1 sm:mb-2">
           <i class="fas fa-star text-[10px] animate-twinkle"></i>
           Personal Information &bull; 2026
         </span>
-        <h2 class="font-serif text-3xl md:text-4xl font-bold text-maroon">
+        <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-maroon">
           Personal Profile
         </h2>
       </header>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center max-w-5xl mx-auto">
-        <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-3.5 md:gap-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-center max-w-5xl mx-auto">
+        <div class="lg:col-span-8 grid grid-cols-3 gap-2 sm:gap-3.5 md:gap-4">
           <div
             v-for="(info, idx) in personalProfile"
             :key="info.label"
             v-reveal="{ variant: 'pop', delay: idx * 60 }"
-            class="bg-cream/95 rounded-2xl border border-border-rose px-4 py-4 md:px-5 md:py-5 text-center hover:-translate-y-1 hover:shadow-soft transition-all"
+            class="bg-cream/95 rounded-xl sm:rounded-2xl border border-border-rose px-2 py-2.5 sm:px-4 sm:py-4 md:px-5 md:py-5 text-center hover:-translate-y-1 hover:shadow-soft transition-all"
           >
-            <div class="w-8 h-8 mx-auto mb-2 rounded-full bg-blush-soft text-maroon flex items-center justify-center text-xs">
+            <div class="w-6 h-6 sm:w-8 sm:h-8 mx-auto mb-1.5 sm:mb-2 rounded-full bg-blush-soft text-maroon flex items-center justify-center text-[10px] sm:text-xs">
               <i :class="info.icon"></i>
             </div>
-            <div class="text-[11px] font-bold uppercase tracking-wider text-maroon">
+            <div class="text-[9px] sm:text-[11px] font-bold uppercase tracking-wide sm:tracking-wider text-maroon leading-tight">
               {{ info.label }}
             </div>
-            <div class="text-sm md:text-base font-semibold text-charcoal mt-1">
+            <div class="text-[11px] sm:text-sm md:text-base font-semibold text-charcoal mt-0.5 sm:mt-1 leading-tight">
               {{ info.value }}
             </div>
           </div>
         </div>
 
         <div class="lg:col-span-4 flex justify-center">
-          <div class="w-48 sm:w-56 lg:w-full max-w-[230px] aspect-[3/4] rounded-t-full rounded-b-3xl bg-cream/70 border-2 border-maroon/20 shadow-soft overflow-hidden flex items-end justify-center pt-3">
+          <div class="w-36 sm:w-56 lg:w-full max-w-[230px] aspect-[3/4] rounded-t-full rounded-b-2xl sm:rounded-b-3xl bg-cream/70 border-2 border-maroon/20 shadow-soft overflow-hidden flex items-end justify-center pt-2 sm:pt-3">
             <img
               src="/img/profile-formal.webp"
               alt="Foto formal Anaya Bunga Kirana"
@@ -110,7 +110,7 @@
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <div class="lg:col-span-4 flex justify-center lg:sticky lg:top-24">
-          <div class="w-56 sm:w-64 lg:w-full max-w-[280px] rounded-3xl bg-surface p-2 border border-border-rose shadow-soft hover:-translate-y-1 transition-transform">
+          <div class="w-40 sm:w-64 lg:w-full max-w-[280px] rounded-2xl sm:rounded-3xl bg-surface p-1.5 sm:p-2 border border-border-rose shadow-soft hover:-translate-y-1 transition-transform">
             <div class="aspect-[3/4] rounded-2xl overflow-hidden bg-blush-pale">
               <img
                 src="/img/education-almamater.jpg"

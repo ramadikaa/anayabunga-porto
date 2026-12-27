@@ -6,7 +6,7 @@
     </section>
 
     <!-- Editorial Ornamental Divider -->
-    <div class="section-divider max-w-4xl mx-auto px-6 py-4 md:py-6 flex items-center gap-4" aria-hidden="true">
+    <div class="section-divider max-w-4xl mx-auto px-4 py-2 sm:py-4 md:py-6 flex items-center gap-3 sm:gap-4" aria-hidden="true">
       <span class="h-px flex-1 bg-gradient-to-r from-transparent via-blush to-maroon/25"></span>
       <span class="w-8 h-8 rounded-full bg-blush-soft border border-maroon/20 text-maroon flex items-center justify-center text-xs shadow-sm">
         ✿
@@ -20,7 +20,7 @@
     </section>
 
     <!-- Editorial Ornamental Divider -->
-    <div class="section-divider max-w-4xl mx-auto px-6 py-4 md:py-6 flex items-center gap-4" aria-hidden="true">
+    <div class="section-divider max-w-4xl mx-auto px-4 py-2 sm:py-4 md:py-6 flex items-center gap-3 sm:gap-4" aria-hidden="true">
       <span class="h-px flex-1 bg-gradient-to-r from-transparent via-blush to-maroon/25"></span>
       <span class="w-8 h-8 rounded-full bg-blush-soft border border-maroon/20 text-maroon flex items-center justify-center text-xs shadow-sm">
         ✦
@@ -34,7 +34,7 @@
     </section>
 
     <!-- Editorial Ornamental Divider -->
-    <div class="section-divider max-w-4xl mx-auto px-6 py-4 md:py-6 flex items-center gap-4" aria-hidden="true">
+    <div class="section-divider max-w-4xl mx-auto px-4 py-2 sm:py-4 md:py-6 flex items-center gap-3 sm:gap-4" aria-hidden="true">
       <span class="h-px flex-1 bg-gradient-to-r from-transparent via-blush to-maroon/25"></span>
       <span class="w-8 h-8 rounded-full bg-blush-soft border border-maroon/20 text-maroon flex items-center justify-center text-xs shadow-sm">
         ♥
@@ -48,7 +48,7 @@
     </section>
 
     <!-- Editorial Ornamental Divider -->
-    <div class="section-divider max-w-4xl mx-auto px-6 py-4 md:py-6 flex items-center gap-4" aria-hidden="true">
+    <div class="section-divider max-w-4xl mx-auto px-4 py-2 sm:py-4 md:py-6 flex items-center gap-3 sm:gap-4" aria-hidden="true">
       <span class="h-px flex-1 bg-gradient-to-r from-transparent via-blush to-maroon/25"></span>
       <span class="w-8 h-8 rounded-full bg-blush-soft border border-maroon/20 text-maroon flex items-center justify-center text-xs shadow-sm">
         ❀

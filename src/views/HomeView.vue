@@ -1,9 +1,9 @@
 <template>
-  <section class="px-5 md:px-10 py-6 md:py-10 flex flex-col justify-center min-h-[calc(100vh-11rem)] gap-10 md:gap-14">
+  <section class="px-3 sm:px-5 md:px-10 py-4 sm:py-6 md:py-10 flex flex-col justify-center lg:min-h-[calc(100vh-11rem)] gap-6 sm:gap-10 md:gap-14">
     <!-- Hero Section -->
-    <div class="flex flex-col-reverse gap-10 items-center justify-between lg:flex-row lg:gap-12">
+    <div class="flex flex-col-reverse gap-5 sm:gap-10 items-center justify-between lg:flex-row lg:gap-12">
       <!-- Left Editorial Copy -->
-      <div class="space-y-4 text-center lg:text-left max-w-xl">
+      <div class="space-y-2.5 sm:space-y-4 text-center lg:text-left max-w-xl">
         <div class="fadein-bot stagger-1 flex justify-center lg:justify-start">
           <span class="pill-badge">
             <i class="fas fa-star text-[10px] animate-twinkle" aria-hidden="true"></i>
@@ -11,24 +11,24 @@
           </span>
         </div>
 
-        <p class="text-maroon/80 text-sm md:text-base font-medium fadein-up stagger-1">
+        <p class="text-maroon/80 text-xs sm:text-sm md:text-base font-medium fadein-up stagger-1">
           Halo, saya
         </p>
 
-        <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold text-maroon leading-[1.1] tracking-tight fadein-up stagger-2">
+        <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-maroon leading-[1.1] tracking-tight fadein-up stagger-2">
           Anaya
-          <span class="italic font-medium block sm:inline">Bunga Kirana</span>
+          <span class="italic font-medium inline sm:inline">Bunga Kirana</span>
         </h1>
 
-        <div class="py-1 min-h-[2.4rem] fadein-up stagger-3">
+        <div class="py-0.5 sm:py-1 min-h-[1.8rem] sm:min-h-[2.4rem] fadein-up stagger-3">
           <TypeWriter
             :phrases="roles"
             :period="2000"
-            class="text-lg sm:text-xl md:text-2xl font-semibold text-charcoal"
+            class="text-base sm:text-xl md:text-2xl font-semibold text-charcoal"
           />
         </div>
 
-        <p class="text-charcoal-muted text-sm md:text-base leading-relaxed fadein-up stagger-4">
+        <p class="text-charcoal-muted text-xs sm:text-sm md:text-base leading-relaxed fadein-up stagger-4">
           Mahasiswa tingkat akhir S1 Ilmu Komunikasi dengan pengalaman lebih dari 4 tahun di industri FMCG, khususnya
           <span class="text-maroon font-medium">brand activation</span>,
           <span class="text-maroon font-medium">sales promotion</span>,
@@ -38,7 +38,7 @@
         </p>
 
         <!-- CTAs -->
-        <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-3 fadein-up stagger-5">
+        <div class="pt-2 sm:pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3 fadein-up stagger-5">
           <router-link
             to="/#projects"
             class="btn-maroon py-2.5 px-6 md:py-3 md:px-7 text-sm"
@@ -67,7 +67,7 @@
         ></div>
 
         <!-- Arch Portrait Frame with Real Cutout Photo -->
-        <div class="relative w-60 h-72 sm:w-72 sm:h-[22rem] md:w-80 md:h-[25rem] rounded-t-full rounded-b-[2.5rem] bg-gradient-to-b from-blush via-blush-soft to-cream border-2 border-maroon/25 shadow-soft-lg overflow-hidden flex items-end justify-center bg-dots-blush">
+        <div class="relative w-44 h-56 sm:w-72 sm:h-[22rem] md:w-80 md:h-[25rem] rounded-t-full rounded-b-[2rem] sm:rounded-b-[2.5rem] bg-gradient-to-b from-blush via-blush-soft to-cream border-2 border-maroon/25 shadow-soft-lg overflow-hidden flex items-end justify-center bg-dots-blush">
           <img
             src="/img/profile-hero.webp"
             alt="Anaya Bunga Kirana"
@@ -94,9 +94,9 @@
     </div>
 
     <!-- Cute Soft-Pink Marquee Ribbon with Wave/Scallop Dividers -->
-    <div class="-mx-5 md:-mx-10 fadein-up stagger-5">
+    <div class="-mx-3 sm:-mx-5 md:-mx-10 fadein-up stagger-5">
       <WaveDivider variant="scallop" color="rgba(244, 200, 206, 0.85)" class="-mb-px" />
-      <div class="marquee-wrapper overflow-hidden bg-blush/85 py-3.5 select-none">
+      <div class="marquee-wrapper overflow-hidden bg-blush/85 py-2.5 sm:py-3.5 select-none">
         <div class="marquee-track">
           <div v-for="copy in 2" :key="copy" class="flex items-center gap-8 pr-8">
             <span
@@ -114,23 +114,23 @@
     </div>
 
     <!-- Stats / Highlight Strip -->
-    <div v-reveal="'up'" class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 md:gap-5 max-w-5xl w-full mx-auto">
+    <div v-reveal="'up'" class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 md:gap-5 max-w-5xl w-full mx-auto">
       <div
         v-for="(stat, idx) in highlights"
         :key="stat.label"
         v-reveal="{ variant: 'pop', delay: idx * 80 }"
-        class="editorial-card rounded-3xl px-4 py-5 md:px-6 md:py-6 text-center hover:-translate-y-1.5 hover:-rotate-1 group"
+        class="editorial-card rounded-2xl sm:rounded-3xl px-3 py-3.5 sm:px-5 sm:py-5 md:px-6 md:py-6 text-center hover:-translate-y-1.5 hover:-rotate-1 group"
       >
-        <div class="w-10 h-10 mx-auto mb-3 rounded-2xl bg-blush-soft border border-maroon/15 flex items-center justify-center text-maroon group-hover:bg-maroon group-hover:text-cream transition-colors hover-wiggle">
-          <i :class="stat.icon" class="text-sm"></i>
+        <div class="w-8 h-8 sm:w-10 sm:h-10 mx-auto mb-2 sm:mb-3 rounded-xl sm:rounded-2xl bg-blush-soft border border-maroon/15 flex items-center justify-center text-maroon group-hover:bg-maroon group-hover:text-cream transition-colors hover-wiggle">
+          <i :class="stat.icon" class="text-xs sm:text-sm"></i>
         </div>
-        <div class="font-serif text-2xl sm:text-3xl font-bold text-maroon tracking-tight">
+        <div class="font-serif text-xl sm:text-3xl font-bold text-maroon tracking-tight">
           {{ stat.value }}
         </div>
-        <div class="text-xs sm:text-sm font-semibold text-charcoal mt-1">
+        <div class="text-[11px] sm:text-sm font-semibold text-charcoal mt-0.5 sm:mt-1">
           {{ stat.label }}
         </div>
-        <div class="text-[11px] text-charcoal-muted mt-0.5">
+        <div class="text-[10px] sm:text-[11px] text-charcoal-muted mt-0.5">
           {{ stat.sub }}
         </div>
       </div>
@@ -138,32 +138,32 @@
 
     <!-- Trusted Brands & Collaborations Strip -->
     <div v-reveal="'up'" class="max-w-5xl w-full mx-auto">
-      <div class="rounded-3xl bg-blush-pale/90 border border-border-rose px-5 py-7 md:px-10 md:py-8 text-center shadow-soft relative overflow-hidden">
+      <div class="rounded-2xl sm:rounded-3xl bg-blush-pale/90 border border-border-rose px-3 py-5 sm:px-6 sm:py-7 md:px-10 md:py-8 text-center shadow-soft relative overflow-hidden">
         <span class="hidden sm:block absolute top-4 left-6 text-maroon/25 text-lg animate-twinkle" aria-hidden="true">✦</span>
         <span class="hidden sm:block absolute bottom-4 right-6 text-maroon/25 text-lg animate-twinkle" style="animation-delay: 1s;" aria-hidden="true">✦</span>
 
-        <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-maroon mb-2">
+        <p class="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.2em] text-maroon mb-1 sm:mb-2">
           <i class="fas fa-heart text-[9px] mr-1 animate-heartbeat" aria-hidden="true"></i>
           Brands &amp; Collaborations
         </p>
-        <h2 class="font-serif italic text-xl sm:text-2xl font-semibold text-charcoal mb-5">
+        <h2 class="font-serif italic text-lg sm:text-2xl font-semibold text-charcoal mb-3.5 sm:mb-5">
           Pengalaman &amp; Proyek Bersama Brand Pilihan
         </h2>
 
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 md:gap-4 max-w-4xl mx-auto">
+        <div class="grid grid-cols-4 gap-2 sm:gap-3.5 md:gap-4 max-w-4xl mx-auto">
           <div
             v-for="(brand, idx) in brands"
             :key="brand.name"
             v-reveal="{ variant: 'pop', delay: idx * 55 }"
             :title="brand.name"
-            class="group bg-surface rounded-2xl border border-border-rose h-20 sm:h-24 px-4 py-3 flex items-center justify-center shadow-sm hover:border-maroon/35 hover:-translate-y-1 hover:shadow-soft transition-all"
+            class="group bg-surface rounded-xl sm:rounded-2xl border border-border-rose h-14 sm:h-20 md:h-24 p-2 sm:px-4 sm:py-3 flex items-center justify-center shadow-sm hover:border-maroon/35 hover:-translate-y-1 hover:shadow-soft transition-all"
           >
             <img
               :src="brand.logo"
               :alt="brand.name"
               loading="lazy"
               decoding="async"
-              class="max-h-12 sm:max-h-14 w-auto max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              class="max-h-9 sm:max-h-12 md:max-h-14 w-auto max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
             >
           </div>
         </div>
@@ -171,32 +171,32 @@
     </div>
 
     <!-- Beyond The Portfolio Polaroid Strip (Clickable Lightbox) -->
-    <div class="max-w-6xl w-full mx-auto pt-2 space-y-6">
-      <div v-reveal="'up'" class="text-center space-y-2">
+    <div class="max-w-6xl w-full mx-auto pt-1 sm:pt-2 space-y-3.5 sm:space-y-6">
+      <div v-reveal="'up'" class="text-center space-y-1 sm:space-y-2">
         <span class="pill-badge">
           <i class="fas fa-camera-retro text-[10px]"></i>
           <span>Moments &amp; Highlights</span>
         </span>
-        <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-maroon">
+        <h2 class="font-serif text-xl sm:text-3xl md:text-4xl font-bold text-maroon">
           Beyond The Portfolio
         </h2>
-        <p class="text-xs sm:text-sm text-charcoal-muted">
+        <p class="text-[11px] sm:text-sm text-charcoal-muted">
           Klik foto untuk melihat lebih besar
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+      <div class="grid grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-4">
         <button
           v-for="(photo, idx) in galleryPhotos"
           :key="photo.src"
           type="button"
           v-reveal="{ variant: 'pop', delay: idx * 65 }"
-          class="group bg-surface p-2 pb-4 rounded-2xl border border-border-rose shadow-soft transition-all duration-300 hover:scale-105 hover:rotate-0 hover:z-10 hover:border-maroon/35 focus:outline-none focus:ring-2 focus:ring-maroon/40 text-left"
+          class="group bg-surface p-1 pb-2 sm:p-2 sm:pb-4 rounded-xl sm:rounded-2xl border border-border-rose shadow-soft transition-all duration-300 hover:scale-105 hover:rotate-0 hover:z-10 hover:border-maroon/35 focus:outline-none focus:ring-2 focus:ring-maroon/40 text-left"
           :class="photo.tilt"
           :aria-label="`Perbesar foto ${photo.caption}`"
           @click="openLightbox(idx)"
         >
-          <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-blush-pale">
+          <div class="relative aspect-[4/5] rounded-lg sm:rounded-xl overflow-hidden bg-blush-pale">
             <img
               :src="photo.src"
               :alt="photo.caption"
@@ -210,7 +210,7 @@
               </span>
             </div>
           </div>
-          <p class="text-[10px] font-semibold text-maroon text-center mt-2 truncate px-1">
+          <p class="text-[9px] sm:text-[10px] font-semibold text-maroon text-center mt-1 sm:mt-2 truncate px-0.5 sm:px-1">
             {{ photo.caption }}
           </p>
         </button>

@@ -44,7 +44,7 @@
 
     <!-- Top Fixed Navbar -->
     <header class="fixed top-0 left-0 right-0 z-[100] w-full bg-cream/90 backdrop-blur-md border-b border-border-rose shadow-sm">
-      <nav class="max-w-7xl mx-auto px-5 md:px-10 h-16 md:h-[74px] flex items-center justify-between">
+      <nav class="max-w-7xl mx-auto px-3.5 sm:px-5 md:px-10 h-14 sm:h-16 md:h-[74px] flex items-center justify-between">
         <!-- Brand Logo -->
         <button
           type="button"
@@ -133,7 +133,7 @@
     </header>
 
     <!-- Main Route View -->
-    <main class="relative z-10 max-w-7xl w-full mx-auto flex-1 pt-20 md:pt-24 pb-12">
+    <main class="relative z-10 max-w-7xl w-full mx-auto flex-1 pt-16 sm:pt-20 md:pt-24 pb-6 sm:pb-12">
       <router-view v-slot="{ Component }">
         <transition name="page-bloom" mode="out-in">
           <component :is="Component" />
@@ -194,7 +194,7 @@
         type="button"
         aria-label="Kembali ke atas"
         title="Kembali ke atas"
-        class="fixed bottom-6 right-5 z-[95] w-11 h-11 rounded-full bg-maroon text-cream border-2 border-cream shadow-soft-lg hover:bg-maroon-dark hover:-translate-y-1 transition-all flex items-center justify-center"
+        class="fixed bottom-4 right-3.5 sm:bottom-6 sm:right-5 z-[95] w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-maroon text-cream border-2 border-cream shadow-soft-lg hover:bg-maroon-dark hover:-translate-y-1 transition-all flex items-center justify-center"
         @click="scrollToTop"
       >
         <i class="fas fa-arrow-up text-xs"></i>

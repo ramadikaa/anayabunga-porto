@@ -1,13 +1,13 @@
 <template>
-  <section class="px-5 md:px-10 py-10 md:py-16 flex flex-col justify-center items-center">
+  <section class="px-3 sm:px-5 md:px-10 py-6 sm:py-10 md:py-16 flex flex-col justify-center items-center">
     <div class="relative w-full max-w-2xl">
       <!-- Floating Cute Sparkles Around Card -->
       <span class="hidden sm:block absolute -top-5 -left-4 text-maroon/45 text-2xl animate-twinkle" aria-hidden="true">✦</span>
       <span class="hidden sm:block absolute -bottom-5 -right-4 text-maroon/40 text-2xl animate-float-slow" aria-hidden="true">✿</span>
 
-      <div class="editorial-card rounded-[2rem] px-6 py-10 sm:px-12 sm:py-14 text-center bg-dots-blush relative overflow-hidden pop-in">
+      <div class="editorial-card rounded-3xl sm:rounded-[2rem] px-4 py-7 sm:px-12 sm:py-14 text-center bg-dots-blush relative overflow-hidden pop-in">
         <!-- Decorative Photo Crest -->
-        <div class="w-24 h-24 sm:w-28 sm:h-28 mx-auto mb-5 rounded-full bg-blush p-1 border-2 border-maroon/25 shadow-soft-lg animate-float-slow overflow-hidden">
+        <div class="w-20 h-20 sm:w-28 sm:h-28 mx-auto mb-3.5 sm:mb-5 rounded-full bg-blush p-1 border-2 border-maroon/25 shadow-soft-lg animate-float-slow overflow-hidden">
           <img
             src="/img/contact-avatar.jpg"
             alt="Anaya Bunga Kirana"
@@ -17,16 +17,16 @@
           >
         </div>
 
-        <span class="pill-badge mb-3">
+        <span class="pill-badge mb-2 sm:mb-3">
           <i class="fas fa-heart text-[10px] animate-heartbeat"></i>
           <span>Open for Collaborations</span>
         </span>
 
-        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-maroon mb-4">
+        <h2 class="font-serif text-2xl sm:text-5xl font-bold text-maroon mb-2.5 sm:mb-4">
           Let's Connect
         </h2>
 
-        <p class="text-sm sm:text-base text-charcoal-muted mb-8 max-w-md mx-auto leading-relaxed">
+        <p class="text-xs sm:text-base text-charcoal-muted mb-5 sm:mb-8 max-w-md mx-auto leading-relaxed">
           Terima kasih telah meluangkan waktu untuk menjelajahi portofolio saya. Saya selalu terbuka untuk peluang baru, kolaborasi bermakna, dan proyek kreatif di mana saya dapat belajar, berkontribusi, dan berkembang.
         </p>
 
